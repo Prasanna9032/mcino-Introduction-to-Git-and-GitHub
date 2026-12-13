@@ -1,0 +1,24 @@
+$ curl https://api.github.com/repos/Prasanna9032/mcino-Introduction-to-Git-and-GitHub/pulls/1
+
+{
+  "id": 1,
+  "number": 1,
+  "state": "closed",
+  "title": "Update README.md",
+  "merged": true,
+  "head": {
+    "label": "Prasanna9032:bug-fix-typo",
+    "ref": "bug-fix-typo",
+    "repo": {
+      "full_name": "Prasanna9032/mcino-Introduction-to-Git-and-GitHub",
+      "fork": true
+    }
+  },
+  "base": {
+    "label": "Prasanna9032:main",
+    "ref": "main",
+    "repo": {
+      "full_name": "Prasanna9032/mcino-Introduction-to-Git-and-GitHub"
+    }
+  }
+}
